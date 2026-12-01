@@ -1,4 +1,4 @@
-def bubble_sort_reverse(list_to_sort):
+def bubble_sort_backwards(list_to_sort):
     sorted = False
     while not sorted:
         swaps = 0
@@ -14,5 +14,5 @@ def bubble_sort_reverse(list_to_sort):
 
 my_list = [9,8,7,6,5,4,3,2,1]
 print("List before sorting: ", my_list)
-bubble_sort_reverse(my_list)
+bubble_sort_backwards(my_list)
 print("List after sorting: ", my_list)
