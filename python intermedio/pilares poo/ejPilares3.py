@@ -10,12 +10,12 @@ class Warrior:
 
     def attack(self):
         print(f"{self.name} attacks with a sword!")
-        return 
+      
 
 
     def defend(self):
         print(f"{self.name} defends with a shield!")
-        return
+      
 
 
 class Mage:
@@ -25,12 +25,12 @@ class Mage:
 
     def cast_spell(self):
         print(f"{self.name} casts a fireball!")
-        return
+
 
 
     def teleport(self):
         print(f"{self.name} teleports to a safe location!")
-        return
+
 
 
 class BattleMage(Warrior, Mage):
