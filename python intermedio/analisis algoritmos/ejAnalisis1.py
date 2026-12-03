@@ -1,0 +1,12 @@
+def bubble_sort(list_to_sort):
+    sorted = False                                                     #O(1)
+    while not sorted:                                                  #O(n)
+        swaps = 0                                                      #O(1)
+        for i in range(len(list_to_sort) - 1):                         #O(n^2)
+            if list_to_sort[i] > list_to_sort [i+1]:                   #O(1)
+                temp = list_to_sort[i]                                 #O(1)
+                list_to_sort[i] = list_to_sort[i+1]                    #O(1)
+                list_to_sort[i+1] = temp                               #O(1)
+                swaps += 1                                             #O(1)
+        if swaps == 0:                                                 #O(1)
+            sorted = True                                              #O(1)
