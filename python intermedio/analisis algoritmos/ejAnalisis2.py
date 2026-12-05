@@ -5,7 +5,7 @@ def print_numbers_times_2(numbers_list):
 
 def check_if_lists_have_an_equal(list_a, list_b):
 	for element_a in list_a:            #O(n)
-		for element_b in list_b:        #O(n^2)   is it just the m -> n?
+		for element_b in list_b:        #O(n*m)   like that?
 			if element_a == element_b:  #O(1)
 				return True             #O(1)
 				
