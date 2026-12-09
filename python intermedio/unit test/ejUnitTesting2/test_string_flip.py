@@ -24,6 +24,17 @@ def test_string_flip_works_with_numbers():
     # Assert
     assert result == "4321"
 
+def test_string_flip():
+
+    # Arrange
+    input_string = "hello world! pilf gnirts"
+    
+    # Act
+    result = string_flip(input_string)
+    
+    # Assert
+    assert result == "string flip !dlrow olleh"
+
 
 def test_string_flip_doesnt_work_with_different_types():
 
